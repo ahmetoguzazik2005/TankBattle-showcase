@@ -1,55 +1,44 @@
 # Tank Battle
 
-A tank combat game made in Unity, where **everything is generated in
-code**: the maps, the tank models, the effects, the interface and the sound. The project has no
-3D models, textures or audio from outside, apart from one engine recording.
-
-<!-- Gameplay video: on github.com, open this file, click the pencil (Edit), drag your .mp4 here
-     (under 10 MB), and GitHub replaces it with a link that plays right on this page. -->
+A single-player tank combat game made in Unity. Everything in it is generated in code: the
+maps, the tank models, the textures, the effects, the interface and the sound. The only
+outside asset is one engine recording.
 
 https://github.com/user-attachments/assets/69ad8d54-38fd-4531-acd9-dc8d6dcc2a47
 
-
-
 ![Battle](media/battle.png)
 
-## Highlights
+## What it is about
 
-- **Real armour mechanics.** Convex hull and turret colliders with real slopes; effective
-  thickness from the impact angle, ricochets, overmatch, AP and HE shells, spaced armour on
-  tracks and side skirts, ammo-rack explosions.
-- **Twelve Second World War tanks** with their real armour, guns, top speeds and gun
-  elevation: M24 Chaffee, BT-7, T-34-85, Sherman, Panzer IV, Cromwell, Tiger I, IS-2,
-  Churchill, Tiger II, Jagdpanther, SU-100. Every model is built from code.
-- **Tank designer.** Hull, turret, gun, engine and six armour plates; weight comes from the
-  steel volume, so armour costs mobility. Mix the real tanks' parts on your own design.
-- **Ballistics and spotting.** Shells fly with gravity; the sight shows where the shot will
-  land and the chance of hitting. Enemies stay hidden until your team spots them; bushes,
-  camouflage and firing all matter.
-- **AI** with A* pathfinding, hull-down firing positions, reloading in cover, aiming at weak
-  spots, role-based tactics for light, medium and heavy tanks, and shared sightings.
-- **Procedural 600 m maps** with hills: countryside, city, canyon and forest. Trees and
-  fences fall over when hit, tanks climb over logs and tilt with the ground.
-- **Challenge mode:** 30 levels where you build a team on a budget under extra rules.
-  Prices come from each tank's combat value.
-- **Synthesised sound:** cannon shots with echo and reverb, armour hits, ricochets,
-  explosions and track noise, all generated at runtime.
+- **Armour that behaves like armour.** Sloped plates, ricochets, overmatch, spaced armour,
+  AP and HE shells, damaged parts and ammo-rack explosions. Where you hit matters more than
+  what you drive.
+- **35 real tanks** from the Second World War to about 1970, from the USSR, Germany, the US,
+  Britain, France and Austria, with their real armour, guns, size, weight and speed. Every
+  model is built from code.
+- **Tank designer.** Hull, turret, gun, engine and armour; weight comes from the steel, so
+  armour costs speed. Prices come from what a tank can do in a fight.
+- **AI team-mates and enemies** that find cover, fight hull-down, flank, focus fire and
+  retreat to reload.
+- **Four procedural maps** (countryside, city, canyon, forest) on hilly 600 m terrain, with
+  summer and winter versions, times of day, rain and snow.
+- **Modes:** Battle (you and AI team-mates, up to 15 against 15), Simulation (AI against AI)
+  and Challenge (30 levels: build a team on a budget, or play a scenario).
 
-![The twelve tanks, rendered from the game's model code](media/tanks.png)
+![The 35 tanks, as the game renders them](media/tanks.png)
 
-![The four maps as the minimap shows them](media/maps.png)
+![The four maps](media/maps.png)
 
 ## Technical notes
 
-- [Armour and ballistics](docs/armour-and-ballistics.md): how a shell gets from the gun to a damage number
-- [The AI](docs/ai.md): how the computer players choose where to stand, what to shoot and when
-- [Simulation](docs/simulation.md): how a design becomes a moving tank, following the hills, ramming and falling trees
+- [Armour and ballistics](docs/armour-and-ballistics.md): from the gun to a damage number
+- [The AI](docs/ai.md): where the computer players stand, what they shoot and when
+- [Simulation](docs/simulation.md): designs, driving, hills and collisions
 
 ## Built with
 
-Unity 6, C#. About 13,000 lines across 81 scripts; no Asset Store packages.
-
-## Source code
+Unity 6 and C#: about 22,000 lines in 99 scripts, no Asset Store packages.
+Studio: AOA. Current version: 0.6.1 (Windows and macOS).
 
 The source code is private. If you would like to see it, get in touch.
 

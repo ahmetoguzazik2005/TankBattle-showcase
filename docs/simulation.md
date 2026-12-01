@@ -27,7 +27,7 @@ A sloped plate is longer than a vertical one, so it weighs more: slopes are not 
 | Pull from standstill | `0.1 × hp/t` m/s², clamped to 0.8–4 |
 | Hull turning | `40 × √(hp/t ÷ 20)` °/s, scaled by hull size, clamped to 12–60 |
 
-The class the AI uses (light, medium, heavy) comes from the final mass. The twelve historical
+The class the AI uses (light, medium, heavy) comes from the final mass. The 35 historical
 tanks were given the engine power that reproduces their real top speed with their modelled
 weight, so a Tiger I does 45 km/h because of its 53 modelled tonnes and its engine, not because
 it was told to.
